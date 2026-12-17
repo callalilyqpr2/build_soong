@@ -131,7 +131,7 @@ def parse_args():
   if args.build_thumbprint_file:
     config["BuildThumbprint"] = args.build_thumbprint_file.read().strip()
 
-  if config["BuildNumber"].startswith("eng."):
+  if config["BuildNumber"] == "eng":
     config["BuildNumber"] = config["DateUtc"]
 
   override_config(config)

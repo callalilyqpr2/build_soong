@@ -260,3 +260,6 @@ vendor\.lineage\..*
 # Lineage adds
 lineageos\.platform
 org\.lineageos\.platform\.internal
+
+# LMOFreeform
+com\.libremobileos\.freeform
